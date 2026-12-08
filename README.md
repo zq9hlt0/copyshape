@@ -113,4 +113,4 @@ python -m pytest -q
 
 Tests use real temporary directories, sparse files, hardlinks, out-of-tree names, odd filenames and symlinks. Randomized reference models independently check payload, block rounding and per-pool placement. Error tests cover scan limits, output failure and detected metadata changes. No benchmark or adoption claim is made.
 
-MIT License. Copyright 2026 Anish Pentyala.
+MIT License. Copyright 2026 zq9hlt0.
